@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    height: 60px;
+    width: 100%;
+   background-color: white;
+  box-shadow: 0 1px 4px rgb(143, 140, 140);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2;
+   
+
+}
+.nav{
+     height: 60px;
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 30px;
+    align-items: center;
+
+   
+}
+h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+
+}
+.parent1{
+    padding: 30px;
+    margin-right: 150px;
+    margin-left: 150px;
+}
+.parent{
+    display: grid;
+    /* grid-template-columns: 1fr 1fr 1fr 1fr; */
+    grid-template-columns: repeat(auto-fit,minmax(220px,auto)); 
+    gap: 1.2rem;
+    
+}
+img{
+    width: 100%;
+}
+.child{
+         position: relative;
+
+
+}
+.child:hover{
+    padding: 10px;
+    border: 2px solid black;
+    transition: 0.4s;
+}
+.icon{
+    position: absolute;
+   right: 5px;
+    bottom: 5px;
+    background-color: black;
+    padding: 2px;
+    color: white;
+}
+.cart-box{
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: white;
+    height: 90%;
+    width: 25%;
+    z-index: 3;
+  
+}
+.icon-x{
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    margin-top: 20px;
+    margin-right: 10px;
+}
+ .p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin-top: 10px;
+ }
+.box{
+    margin: 20px;
+    display: grid;
+    grid-template-columns: 25% 70% 25%;
+}
+.image{
+    height: 70px;
+    width: 60px;
+}
+.btn{ 
+ margin-left: 160px;
+ margin-right: 160px;
+  color: white;
+  background-color: red;
+  height: 40px;
+  width: 100px;
+  border: none;
+
+}
+.para{
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    margin-right: 25px;
+    margin-bottom: 40px;
+}
